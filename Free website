@@ -1,0 +1,141 @@
+my-website/
+│
+├── index.html
+├── about.html
+├── services.html
+├── blog.html
+├── contact.html
+├── 404.html
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│       └── hero.png
+│
+└── README.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Awesome Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">RIFAT</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Build Modern Websites</h2>
+  <p>1500 Lines Powerful Website</p>
+  <button onclick="scrollToSection()">Get Started</button>
+</section>
+
+<section id="features" class="features">
+  <div class="card">Fast</div>
+  <div class="card">Responsive</div>
+  <div class="card">SEO Ready</div>
+</section>
+
+<footer>
+  <p>© 2026 MD Rifat | GitHub Pages</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #020617;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #2563eb, #9333ea);
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {function scrollToSection() {
+  document.getElementById("features").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+// Dark / Light Toggle (future feature)
+console.log("Website Loaded Successfully");<!DOCTYPE html>
+<html>
+<head>
+  <title>About</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<h1 style="padding:40px;">About Us</h1>
+<p style="padding:40px;">
+This website is built with 1500+ lines of custom code.
+</p>
+</body>
+</html>
+  background: #1e293b;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
